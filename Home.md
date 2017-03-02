@@ -9,11 +9,11 @@ Skip this step if you already have an account.
 1. On the login page - click Sign Up to create a new user
 2. Enter your desired username and password and press the Sign Up button
 If the new user was created successfully you will be directed to your tasks page
-![](http://i.imgur.com/fR4L0wW)
+![](http://i.imgur.com/fR4L0wW.png)
 ### Existing User
 Enter your desired username and password and press the Log In button
 If you entered the correct data - you will be directed to your tasks page
-![](http://i.imgur.com/TNWW1gO)
+![](http://i.imgur.com/TNWW1gO.png)
 
 ### Creating a new task
 Enter a name and a status for the task and click on Add task
