@@ -26,4 +26,4 @@ Click on Delete task to permanently remove it from the database
 
 ### Logout
 If you don't want the browser to remember you next time you log in - click on Log out when you are done managing your tasks
-![](http://imgur.com/R6N1jSf)
+![](http://i.imgur.com/R6N1jSf.png)
